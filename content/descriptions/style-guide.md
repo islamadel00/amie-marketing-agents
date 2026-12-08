@@ -84,3 +84,23 @@ Accessories (bags, favor bags, mirror, brushes):
 * تصميم مختار بعناية ليكمّل روتينك.
 * جودة واهتمام بأدق التفاصيل.
 ```
+
+## Page layout on Zid (owner instruction, 8 Dec 2026)
+Whenever a product description is edited on Zid, it must use the same display layout as the products already done (Summer Set, the two highlighter sets, Hair Wax). Do not leave or create a description in another layout. If the product being edited is still in an older layout, rebuild it in this one and keep all of its existing text.
+
+Owner rules that go with it (stated 24–29 Nov 2026):
+- Add, never delete: keep every existing sentence unless the owner asks to remove it.
+- Every change goes in Arabic and English, in the long and the short description.
+- No emoji inside descriptions. The owner uses emoji in the product badge only.
+- Badges (الشارة) cannot be set through the Zid tools; the owner sets them in the Zid dashboard.
+
+The layout, in order (inline styles only; copy them from a finished example):
+1. Wrapper `div` (`max-width:720px`, text aligned right for Arabic, left for English).
+2. Header block: small English product name (Arabic page only), `h2` tagline, intro paragraph, then one extra paragraph for a gift or offer when there is one.
+3. Thin divider.
+4. One `<details>` per section with a `+` in the `summary`; inside, white rounded cards (`h4` title + paragraph, or a paragraph alone). Usual sections: contents or gift, key ingredients and benefits, how to use, ingredients, warning.
+5. Closing row of rounded pills (`#EAE2D9` background): size or set contents, then the gift when there is one.
+
+Finished examples with the exact HTML: `content/products/hair-wax-brush-bag-gift/new.json`, `content/products/highlighter-sets-brush-gift/new-chocolate.json`, `content/products/summer-set-bag-gift/description-ar.html`.
+
+Before sending: take a backup of the live description, check that every word of the old text is still in the new one, and check the live page after saving (the storefront can take about 10 minutes to refresh).
