@@ -1,0 +1,101 @@
+[
+ {
+  "n": 1,
+  "slug": "بطاقة-إهداء-ايمي-الرقمية",
+  "productId": "3480e605-482d-4190-9ee7-4749710f27c8",
+  "file": "payloads/01.json",
+  "ar_len": 2516,
+  "en_len": 2545,
+  "ar_md5": "4e670b78"
+ },
+ {
+  "n": 2,
+  "slug": "بطاقة-إهداء-ايمي-350-ريال-1",
+  "productId": "d9d014a2-0a3f-45bb-84b7-e4a4d286eef5",
+  "file": "payloads/02.json",
+  "ar_len": 2516,
+  "en_len": 2545,
+  "ar_md5": "cd9897a7"
+ },
+ {
+  "n": 3,
+  "slug": "بطاقة-إهداء-ايمي-500-ريال-1",
+  "productId": "27c1d1ba-e093-40f6-80e3-536126896d32",
+  "file": "payloads/03.json",
+  "ar_len": 2516,
+  "en_len": 2545,
+  "ar_md5": "10a422c2"
+ },
+ {
+  "n": 4,
+  "slug": "توزيعات-ايمي-مسك-10-حبات",
+  "productId": "86139cdc-636b-45c8-a36e-96c3a272a626",
+  "file": "payloads/04.json",
+  "ar_len": 1066,
+  "en_len": 954,
+  "ar_md5": "e9711603"
+ },
+ {
+  "n": 5,
+  "slug": "توزيعات-كريم-اليدين",
+  "productId": "405c1258-9ccd-455d-9222-d14dea9a34af",
+  "file": "payloads/05.json",
+  "ar_len": 1120,
+  "en_len": 1026,
+  "ar_md5": "fa22e844"
+ },
+ {
+  "n": 6,
+  "slug": "توزيعات-مرطب-الشفاة",
+  "productId": "ef3e5c77-6cd0-470c-b9d4-746f541cd7a3",
+  "file": "payloads/06.json",
+  "ar_len": 1124,
+  "en_len": 1031,
+  "ar_md5": "149dd7c1"
+ },
+ {
+  "n": 7,
+  "slug": "جل-لمعة-الجسم",
+  "productId": "23bf12c7-eaca-4f9e-9b39-783befc5f67b",
+  "file": "payloads/07.json",
+  "ar_len": 3870,
+  "en_len": 3876,
+  "ar_md5": "c5ca0c98"
+ },
+ {
+  "n": 8,
+  "slug": "شنطة-ايمي",
+  "productId": "05327c05-01cb-4473-8e2b-eb7951c39dc1",
+  "file": "payloads/08.json",
+  "ar_len": 2586,
+  "en_len": 2618,
+  "ar_md5": "652b4202"
+ },
+ {
+  "n": 9,
+  "slug": "كيس-التوزيعات-الصغير",
+  "productId": "faaf095a-257a-48d1-a7e6-3d4835ea2459",
+  "file": "payloads/09.json",
+  "ar_len": 953,
+  "en_len": 954,
+  "ar_md5": "89c7f2cb"
+ },
+ {
+  "n": 10,
+  "slug": "كيس-التوزيعات-الكبير",
+  "productId": "09b0eec9-b139-4005-aead-f36ea4ae3935",
+  "file": "payloads/10.json",
+  "ar_len": 970,
+  "en_len": 981,
+  "ar_md5": "d82ad9e9"
+ },
+ {
+  "n": 11,
+  "slug": "مجموعة-الشعر",
+  "productId": "fb577395-d0c7-445a-827e-7afe33d3c3f2",
+  "file": "payloads/11.json",
+  "ar_len": 4786,
+  "en_len": 4778,
+  "ar_md5": "a9ecb186"
+ }
+]
