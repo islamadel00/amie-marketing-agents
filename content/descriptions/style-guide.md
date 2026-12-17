@@ -104,3 +104,9 @@ The layout, in order (inline styles only; copy them from a finished example):
 Finished examples with the exact HTML: `content/products/hair-wax-brush-bag-gift/new.json`, `content/products/highlighter-sets-brush-gift/new-chocolate.json`, `content/products/summer-set-bag-gift/description-ar.html`.
 
 Before sending: take a backup of the live description, check that every word of the old text is still in the new one, and check the live page after saving (the storefront can take about 10 minutes to refresh).
+
+### Why pages lose the layout (found 17 Dec 2026)
+Zid's dashboard description editor rewrites the HTML when a description is saved from it: `<details>`, `<summary>` and the wrapper `div`s are dropped, every block becomes `<p style="margin:6px 0px">`, colours turn into `rgb()` spans, and the `+` from each section header is left behind as plain text. The three gift cards were rebuilt on 8 Dec and found flattened again on 17 Dec. Signs of a flattened page: `margin:6px 0px`, a stray `+` after section titles, no `<details>`.
+- Change description text through the Zid tools (API), not in the dashboard editor.
+- To restore a flattened page, rebuild it from its own text: `content/products/layout-audit-2026-12-17/` has the before and after for 11 products.
+- Not verified: whether saving other fields in the dashboard (badge, images, price) without touching the description also flattens it.
