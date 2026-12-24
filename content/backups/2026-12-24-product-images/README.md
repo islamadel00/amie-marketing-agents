@@ -81,3 +81,5 @@
 - **wax** `deb9699d-30f1-413b-96b0-9b9fd1ee7c4f`: `54229616-f928-445f-ae24-a2ded9092e81` — before/wax-1.jpg
 - **glowset** `2fb41526-724d-46f1-8863-3a7b8f3e400b`: `10234d11-0782-4a75-b013-0f4274707633` — before/glowset-1.jpg
 - **bag** `05327c05-01cb-4473-8e2b-eb7951c39dc1`: `0d51c121-df26-4987-b742-7a098e207fa0` — before/bag-1.jpg
+
+اتبدلت: wax `4fe32cdb`، glowset `cc99fe1d`، bag `b30a71e0`. القديمة اتشالت من زد ونسختها في before/.
