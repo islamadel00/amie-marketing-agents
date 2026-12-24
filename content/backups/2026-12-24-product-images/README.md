@@ -56,3 +56,15 @@
 - **mascara:** من غير تغيير؛ فولدرها في درايف فيه الصورة الأساسية بس.
 
 اتمسح من زد بموافقة إسلام (11، ونسخهم في before/): foot 2 و3 و4، hand 5، lip 3 و5، glow 1 و2 و4، flora 1، natura 1.
+
+## واكس الشعر ومجموعة الشعر — قبل التغيير
+**wax** — `deb9699d-30f1-413b-96b0-9b9fd1ee7c4f`
+1. `54229616-f928-445f-ae24-a2ded9092e81` — before/wax-1.jpg
+2. `d007bebb-bf12-45cd-8b05-68e882664b36` — before/wax-2.jpg
+3. `e3e7e321-9e4f-428d-b2db-ed7e74d749d8` — before/wax-3.jpg
+4. `8c3a4bd2-ba13-4529-b0de-8c55e545853c` — before/wax-4.jpg
+5. `859cdaa4-b01c-4146-9aa7-265a2035a113` — before/wax-5.jpg
+**hairset** — `fb577395-d0c7-445a-827e-7afe33d3c3f2`
+1. `fd9e2d90-6f13-456b-b3be-a6bda79b464d` — before/hairset-1.jpg
+2. `e43c58ca-6749-4b2f-94b4-b60ffbd941c6` — before/hairset-2.jpg
+3. `2a0333cd-a163-4939-a06d-1a880b820857` — before/hairset-3.jpg
