@@ -1,0 +1,64 @@
+/* a'mie: زرار مجموعة الشتاء العايم. للإلغاء: امسح من هنا لحد سطر النهاية */
+(function () {
+  if (window.__amieWinter) return;
+  window.__amieWinter = true;
+  var SLUG = 'مجموعة-الشتاء';
+  var SEEN_KEY = 'amie_winter_msg';
+  var MSG_DELAY = 1500, MSG_TIME = 4000;
+  var IMG = 'data:image/webp;base64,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';
+
+  function start() {
+    var path = location.pathname;
+    try { path = decodeURIComponent(path); } catch (e) { /* الرابط يفضل زي ما هو */ }
+    if (path.indexOf(SLUG) > -1 || /\/(cart|checkout|auth|login|account|orders?|thank)/i.test(path)) return;
+
+    var prefix = (path.match(/^\/[a-z]{2}(-[a-z]{2})?(?=\/|$)/i) || [''])[0];
+    var isAr = (document.documentElement.lang || 'ar').indexOf('ar') === 0;
+
+    var css = document.createElement('style');
+    css.textContent = [
+      '#amie-w{position:fixed;left:16px;bottom:16px;z-index:9990;display:flex;align-items:center;direction:ltr;text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .25s ease}',
+      '#amie-w img{width:52px;height:52px;flex:none;max-width:none;border-radius:50%;border:2px solid #fff;box-sizing:border-box;object-fit:cover;display:block;box-shadow:0 2px 8px rgba(25,25,25,.16)}',
+      '#amie-w span{margin-left:8px;padding:6px 12px;border-radius:14px;background:#fff;color:#191919;font-size:12px;line-height:1.4;white-space:nowrap;box-shadow:0 2px 8px rgba(25,25,25,.1);opacity:0;visibility:hidden;transition:opacity .4s ease,visibility .4s}',
+      '#amie-w.is-m span{opacity:1;visibility:visible}#amie-w:not(.is-m){pointer-events:none}#amie-w img{pointer-events:auto}',
+      '#amie-w:focus-visible{outline:2px solid #191919;outline-offset:3px;border-radius:28px}',
+      '@media (prefers-reduced-motion:reduce){#amie-w,#amie-w span{transition:none}}@media print{#amie-w{display:none}}'
+    ].join('');
+    document.head.appendChild(css);
+
+    var box = document.createElement('a');
+    box.id = 'amie-w';
+    box.href = prefix + '/products/' + encodeURIComponent(SLUG);
+    box.setAttribute('aria-label', isAr ? 'جديد a\u2019mie: مجموعة الشتاء' : 'New a\u2019mie: Winter Set');
+    var pic = document.createElement('img');
+    pic.alt = ''; pic.width = 52; pic.height = 52; pic.src = IMG;
+    var msg = document.createElement('span');
+    msg.dir = isAr ? 'rtl' : 'ltr';
+    msg.textContent = isAr ? 'جديد a\u2019mie' : 'New a\u2019mie';
+    box.appendChild(pic); box.appendChild(msg);
+    document.body.appendChild(box);
+
+    var seen = false;
+    try { seen = !!sessionStorage.getItem(SEEN_KEY); sessionStorage.setItem(SEEN_KEY, '1'); } catch (e) { /* التخزين مقفول */ }
+    if (!seen) {
+      setTimeout(function () { box.classList.add('is-m'); }, MSG_DELAY);
+      setTimeout(function () { box.classList.remove('is-m'); }, MSG_DELAY + MSG_TIME);
+    }
+
+    /* يطلع فوق شريط «أضف للسلة» لما يظهر */
+    var bar = document.getElementById('sticky-add-to-cart');
+    if (!bar) return;
+    function lift() {
+      var r = bar.getBoundingClientRect();
+      var up = r.height && r.top < window.innerHeight ? Math.round(window.innerHeight - r.top) : 0;
+      box.style.transform = up > 0 ? 'translateY(-' + up + 'px)' : '';
+    }
+    lift();
+    window.addEventListener('scroll', lift, { passive: true });
+    window.addEventListener('resize', lift);
+    if (window.MutationObserver) new MutationObserver(function () { lift(); setTimeout(lift, 350); }).observe(bar, { attributes: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+/* نهاية زرار مجموعة الشتاء */
